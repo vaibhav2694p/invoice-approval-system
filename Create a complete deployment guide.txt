@@ -1,0 +1,52 @@
+Create a complete deployment guide for my Windows system using Hyper-V.
+
+Requirement:
+
+Set up a Linux server in Hyper-V, deploy the InvoiceFlow Invoice Approval System, and make the application live on the local network.
+
+Include:
+
+1. Windows PowerShell Setup
+
+* Enable Hyper-V
+* Create Hyper-V virtual switch
+* Create Ubuntu Linux VM
+* Assign RAM, CPU, disk, and network
+* Attach Ubuntu Server ISO
+* Start VM
+
+2. Linux Server Setup
+
+* Install Ubuntu Server
+* Update system packages
+* Install Python, pip, venv, Git, Nginx, and firewall
+* Configure server local IP
+* Allow required ports: 80, 8000, 8501
+
+3. Application Deployment
+
+* Copy the invoice approval system to the Linux server
+* Create Python virtual environment
+* Install requirements.txt
+* Add InvoiceFlow logo in assets/logo.png
+* Configure .env file
+* Start backend FastAPI server
+* Start frontend Streamlit app
+
+4. Production Live Setup
+
+* Configure systemd services for backend and frontend
+* Configure Nginx reverse proxy
+* Run app on local IP
+* Make app accessible from other computers on the same network
+
+5. Access URLs
+
+* Frontend: http://LINUX_SERVER_IP
+* Backend API: http://LINUX_SERVER_IP:8000
+* Local testing: http://localhost:8501
+
+6. Final Output
+   Provide all PowerShell commands, Linux terminal commands, deployment steps, troubleshooting steps, and verification commands.
+
+The final application should be live on my local network using the Linux server IP address.
